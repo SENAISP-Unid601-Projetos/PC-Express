@@ -1,0 +1,816 @@
+@font-face {
+  font-family: "MinhaFonte";
+  src: url("../fonts/CaviarDreams_Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "MinhaOutraFonte";
+  src: url("../fonts/CaviarDreams.ttf") format("truetype");
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e5ddd5;
+}
+
+#cabeca {
+  border-radius: 5px;
+  height: 100px;
+}
+
+#logo {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+#logo2 {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 5px;
+}
+#img {
+  width: 250px;
+  padding: 5px;
+  margin-top: 20px;
+}
+
+#texto {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  margin-left: 100px;
+}
+
+h1 {
+  font-family: "MinhaFonte";
+  font-size: 40px;
+  color: rgb(0, 0, 0);
+}
+
+#home {
+  height: 100px;
+  color: rgb(0, 0, 0);
+  margin-top: 70px;
+  font-size: 30px;
+}
+
+#home:hover {
+  color: #e85900;
+  cursor: pointer;
+}
+
+#quemSomos {
+  height: 100px;
+  color: rgb(0, 0, 0);
+  margin-top: 70px;
+  font-size: 30px;
+}
+
+#quemSomos:hover {
+  color: #e85900;
+  cursor: pointer;
+}
+
+#texto2 {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  margin-left: 100px;
+}
+
+#texto3 {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  margin-left: 100px;
+}
+
+#atendimento {
+  height: 100px;
+  color: rgb(0, 0, 0);
+  margin-top: 70px;
+  font-size: 30px;
+}
+
+#atendimento:hover {
+  color: #e85900;
+  cursor: pointer;
+}
+
+/*Corpo do site*/
+
+p {
+  font-family: "MinhaOutraFonte";
+  font-size: 30px;
+  color: rgb(38, 35, 35);
+}
+
+#banner1 {
+  display: flex;
+  justify-content: center;
+}
+
+#bannerUm {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 100px;
+}
+
+#info {
+  display: flex;
+  justify-content: space-evenly;
+  align-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+#quemSomosInfo {
+  width: 100%;
+  min-width: 0;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  align-content: center;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+#qs {
+  width: 220px;
+}
+
+#infoTexto {
+  width: 400px;
+  align-content: center;
+}
+
+#paragrafo {
+  display: flex;
+  text-align: center;
+}
+
+#banner2 {
+  display: flex;
+  justify-content: center;
+}
+
+#bannerDois {
+  padding-top: 50px;
+  padding-bottom: 100px;
+  width: 80%;
+}
+
+#banner3 {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+#bannerTres {
+  padding-top: 50px;
+  padding-bottom: 100px;
+  width: 400px;
+}
+
+#bannerQuatro {
+  padding-top: 50px;
+  padding-bottom: 100px;
+  width: 400px;
+}
+
+footer {
+  height: 250px;
+}
+
+#contatos {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  align-content: center;
+  min-height: 100%;
+  scroll-margin-top: 100px;
+}
+
+#rodape {
+  width: 230px;
+  height: auto;
+  align-content: center;
+  margin-top: 40px;
+}
+
+#redes1 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+}
+
+#zap {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#icon {
+  width: 40px;
+  height: auto;
+}
+
+#numero {
+  font-family: "MinhaOutraFonte";
+  font-size: 20px;
+  color: #400366;
+}
+
+#mail {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#email {
+  font-family: "MinhaOutraFonte";
+  font-size: 20px;
+  color: #400366;
+}
+
+#redes2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 20px;
+}
+
+#insta {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#instagram {
+  font-family: "MinhaOutraFonte";
+  font-size: 20px;
+  color: #400366;
+}
+
+#tiktok {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#tik {
+  font-family: "MinhaOutraFonte";
+  font-size: 20px;
+  color: #400366;
+}
+#quatro-quadrados {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+.quadrado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quadrado p {
+  font-family: "MinhaOutraFonte";
+  font-size: 18px;
+  color: #262323;
+  text-align: center;
+  margin: 0;
+}
+
+
+#descricao-projetos {
+  margin-bottom: 24px;
+  color: #333;
+  font-size: 1.1em;
+}
+
+#video-projeto {
+  width: 480px;
+  height: 270px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.projetos-box {
+
+  border-radius: 12px;
+  border: 1.5px solid #ccc;
+  padding: 18px 20px;
+  margin: 0 auto 18px auto;
+  max-width: 480px;
+  font-size: 0.8em; 
+  color: #222;
+  box-shadow: 0 2px 8px #0001;
+  display: flex;
+  flex-direction: row;
+}
+.explicacao{
+  font-size: 1.5em; 
+}
+#projetos {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  gap: 40px; 
+  margin: -30px auto 40px auto;/* Espaço entre texto e vídeo */;
+  max-width: 900px;
+  text-align: center;
+}
+.foto-equipe {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 2px solid #bdbdbd;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0 4px;
+  }
+
+  h1, h2, h3 {
+    font-size: 1.2em;
+  }
+
+  #cabeca, #logo, #logo2 {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #banner1, #banner2, #banner3 {
+    flex-direction: column !important;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  #bannerUm, #bannerDois, #bannerTres, #bannerQuatro {
+    width: 100% !important;
+    padding: 10px 0 !important;
+  }
+
+  #info {
+    flex-direction: column;
+    min-height: unset;
+  }
+
+  #quemSomosInfo {
+    min-height: 200px;
+    width: 100%;
+    margin-bottom: 16px;
+  }
+
+  #projetos {
+    flex-direction: column;
+    gap: 16px;
+    margin: 10px 0 20px 0;
+    max-width: 100%;
+  }
+
+  .projetos-box {
+    max-width: 100%;
+    padding: 10px;
+    font-size: 0.95em;
+    margin-bottom: 10px;
+  }
+
+  #video-projeto-placeholder,
+  #videoDestaque {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 180px;
+    max-width: 100vw;
+  }
+
+  #quatro-quadrados {
+    flex-direction: column;
+    gap: 18px;
+    margin: 20px 0;
+  }
+
+
+  .quadrado p {
+    font-size: 1em;
+  }
+  .foto-equipe {
+    width: 120px; 
+    height: 120px; 
+  }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  h1, h2, h3 {
+    font-size: 1.5em;
+  }
+
+  #cabeca, #logo, #logo2 {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #banner1, #banner2, #banner3 {
+    flex-direction: column !important;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  #bannerUm, #bannerDois, #bannerTres, #bannerQuatro {
+    width: 100% !important;
+    padding: 20px 0 !important;
+  }
+
+  #info {
+    flex-direction: column;
+    min-height: unset;
+  }
+
+  #quemSomosInfo {
+    min-height: 250px;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  #projetos {
+    flex-direction: column;
+    gap: 24px;
+    margin: 20px 0 30px 0;
+    max-width: 98vw;
+  }
+
+  .projetos-box {
+    max-width: 95vw;
+    padding: 16px;
+    font-size: 1em;
+    margin-bottom: 12px;
+  }
+
+  #video-projeto,
+  #videoDestaque {
+    width: 95vw !important;
+    height: auto !important;
+    min-height: 220px;
+    max-width: 95vw;
+  }
+
+  #quatro-quadrados {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 24px 0;
+  }
+
+
+
+  .quadrado p {
+    font-size: 1.1em;
+  }
+  .foto-equipe {
+    width: 140px; 
+    height: 140px; 
+  }
+  
+}
+@media (min-width: 1200px) {
+  #projetos, #quatro-quadrados {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* ===============================
+   RESPONSIVIDADE - até 575px
+   =============================== */
+@media (max-width: 575px) {
+
+  /* Layout geral */
+  body {
+    padding: 0 10px;
+  }
+
+  /* Cabeçalho */
+  #cabeca {
+    height: auto;
+  }
+
+  #logo, #logo2 {
+    flex-direction: column;
+    height: auto;
+    margin: 0;
+  }
+
+  #img {
+    width: 150px;
+    margin-top: 10px;
+  }
+
+  #texto, #texto2, #texto3 {
+    margin-left: 0;
+    justify-content: center;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  #home, #quemSomos, #atendimento {
+    font-size: 18px;
+    margin-top: 20px;
+  }
+
+  /* Banners */
+  #banner1, #banner2, #banner3 {
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+  }
+
+  #bannerUm, #bannerDois, #bannerTres, #bannerQuatro {
+    width: 100%;
+    padding: 20px 0;
+  }
+
+  /* Sessão de informações */
+  #info {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #infoTexto {
+    width: 90%;
+    font-size: 20px;
+  }
+
+  #qs {
+    width: 150px;
+  }
+
+  p {
+    font-size: 20px;
+    padding: 0 5px;
+  }
+
+  /* Quadrados */
+  #quatro-quadrados {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  
+
+  .quadrado p {
+    font-size: 16px;
+  }
+
+  /* Projetos */
+  #projetos {
+    flex-direction: column;
+    gap: 20px;
+    margin: 20px auto;
+  }
+
+  .projetos-box {
+    flex-direction: column;
+    width: 90%;
+    font-size: 0.9em;
+    padding: 10px;
+  }
+
+  .explicacao {
+    font-size: 1.1em;
+  }
+
+  #video-projeto-placeholder {
+    width: 100%;
+    height: 200px;
+    font-size: 1em;
+  }
+
+  /* Rodapé */
+  footer {
+    height: auto;
+  }
+
+  #contatos {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  #rodape {
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  #redes1, #redes2 {
+    align-items: center;
+  }
+
+  #icon {
+    width: 30px;
+  }
+
+  #numero, #email, #instagram, #tik {
+    font-size: 16px;
+  }
+  .foto-equipe {
+    width: 100px; 
+    height: 100px;
+  }
+}
+
+/* =========================================
+   RESPONSIVIDADE - de 992px a 1199px
+   ========================================= */
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  /* Layout geral */
+  body {
+    padding: 0 40px;
+  }
+
+  /* Cabeçalho */
+  #cabeca {
+    height: 120px;
+  }
+
+  #logo, #logo2 {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+  }
+
+  #img {
+    width: 220px;
+    margin-top: 0;
+  }
+
+  #texto, #texto2, #texto3 {
+    margin-left: 40px;
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  #home, #quemSomos, #atendimento {
+    font-size: 26px;
+    margin-top: 40px;
+  }
+
+  /* Banners */
+  #banner1, #banner2, #banner3 {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  #bannerUm, #bannerDois, #bannerTres, #bannerQuatro {
+    width: 85%;
+    padding: 50px 0;
+  }
+
+  /* Sessão de informações */
+  #info {
+    flex-direction: row;
+    justify-content: space-around;
+    text-align: left;
+  }
+
+  #infoTexto {
+    width: 45%;
+    font-size: 24px;
+  }
+
+  #qs {
+    width: 250px;
+  }
+
+  p {
+    font-size: 24px;
+  }
+
+  /* Quadrados */
+  #quatro-quadrados {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin: 60px 0;
+  }
+
+ 
+
+  .quadrado p {
+    font-size: 18px;
+  }
+
+  /* Projetos */
+  #projetos {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 40px auto;
+    max-width: 900px;
+  }
+
+  .projetos-box {
+    flex-direction: column;
+    width: 45%;
+    font-size: 1em;
+    padding: 20px;
+  }
+
+  .explicacao {
+    font-size: 1.3em;
+  }
+
+  #video-projeto {
+    width: 480px;
+    height: 270px;
+    font-size: 1.1em;
+  }
+
+  /* Rodapé */
+  footer {
+    height: 250px;
+    padding: 20px 0;
+  }
+
+  #contatos {
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 40px;
+  }
+
+  #rodape {
+    width: 220px;
+    margin-top: 0;
+  }
+
+  #redes1, #redes2 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  #icon {
+    width: 40px;
+  }
+
+  #numero, #email, #instagram, #tik {
+    font-size: 18px;
+  }
+  .foto-equipe {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+
+
+
